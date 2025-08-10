@@ -1,6 +1,14 @@
 # Overview
 
-This is a React-based web application featuring a digital Casio F-91W watch simulator. The project demonstrates a full-stack architecture with a React frontend displaying an interactive digital watch component and an Express.js backend providing API infrastructure. The watch simulator includes authentic features like time display, stopwatch functionality, alarm management, and LCD backlight effects, recreating the classic Casio F-91W experience in a modern web interface.
+This is a React-based web application featuring a pixel-perfect digital Casio F-91W watch simulator. The project demonstrates a full-stack architecture with a React frontend displaying an interactive digital watch component and an Express.js backend providing API infrastructure. The watch simulator includes authentic features like real-time clock display, functional stopwatch with centisecond precision, alarm management with on/off toggle, and LCD backlight effects, recreating the classic Casio F-91W experience in a modern web interface.
+
+## Key Features
+- **Real-time Clock**: Live time display with 12/24 hour format switching
+- **Functional Stopwatch**: Precise timing with centisecond accuracy and start/stop/reset controls
+- **Alarm Mode**: Alarm time display with on/off toggle functionality
+- **LCD Backlight**: Authentic backlight effect that activates for 2 seconds
+- **Interactive Buttons**: Working MODE, ST/SP, RESET, and LIGHT buttons with visual feedback
+- **Authentic Design**: Pixel-perfect recreation of the classic Casio F-91W appearance
 
 # User Preferences
 
